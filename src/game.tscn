@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://badka6da8eqr3"]
+
+[node name="Game" type="Node2D" unique_id=877866919]
+
+[node name="Label" type="Label" parent="." unique_id=909146701]
+offset_left = 551.0
+offset_top = 287.0
+offset_right = 717.0
+offset_bottom = 374.0
+text = "hellow worr"
